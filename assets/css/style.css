@@ -1,0 +1,148 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.headerInicio{
+    background-image: url(../Imagenes/fondoLogo.jpg);
+    background-size: 100%;
+    background-position: center;
+}
+figure{
+    margin: 0;
+}
+header form{
+    margin-top: 4%;
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(22, 22, 22, 0.151);
+    border-radius: 4%;
+    padding: 1%;
+    float: right;
+    color: black;
+}
+header form input,button{
+    width: 80%;
+    border-radius: 5px;
+    padding: 2%;
+    border: none;
+}
+header form label{
+    font-size: small;
+}
+header form button{
+    margin-top: 5px;
+    background-color: olive;
+    color: white;
+}
+nav{
+    background-color: rgba(22, 22, 22, 0.699);
+    padding: 1px;
+    width: 100%;
+    position: fixed;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    margin: 8px;
+}
+nav ul li{
+    display: inline-block;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+.headerInicio figure {
+    padding-top: 4%;
+}
+
+.headerInicio figure img{
+    margin: 22px 0% 15% 0%;
+    width: 20%;
+}
+section{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 4%;
+    margin-bottom: 10%;
+}
+section article{
+    margin: 10px;
+    padding: 10px;
+    flex: 138px;
+}
+section h3{
+    color: olive;
+}
+section p{
+    text-align: justify;
+}
+section article .imagen,.huellita{
+    margin: 0;
+    padding: 0;
+}
+.huellita img{
+    float: left;
+    margin: 0 10px;
+}
+section article .imagen img{
+    width: 60%;
+    float: left;
+    border-radius: 10px;
+    margin: 0% 3% 0% 0%;
+}
+section .formulario form{
+    background-color: rgb(228, 226, 226);
+    text-align: center;
+    box-shadow: 5px 5px 10px rgba(10, 90, 33, 0.705);
+    border-radius: 25px;
+    width: 350px;
+    padding: 10px;
+}
+.formulario form h3{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.formulario form ul{
+    list-style: none;
+    padding: 10px;
+}
+.formulario form ul li{
+    display: flex;
+    margin: 10px;
+}
+.formulario form ul li label{
+    flex-basis: 33%;
+    text-align: justify;
+}
+.formulario form ul li input{
+    border-radius: 10px;
+    padding: 7px;
+    width: 100%;
+}
+.formulario button{
+    background-color: rgb(184, 183, 183);
+    color: white;
+    width: 30%;
+    padding: 3%;
+    cursor: pointer;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+footer{
+    display: flex;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(166, 180, 170, 0.705);
+    width: 98%;
+    margin-left: 1%;
+}
+footer p{
+    text-align: center;
+    flex-basis: 90%;
+}
+footer figure img{
+    margin-top: 20px;
+    width: 160px;
+}
+

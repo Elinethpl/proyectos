@@ -1,0 +1,115 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-image: url(../Imagenes/fondoGuarderia.png);
+    background-size: 55% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 0;
+    margin: 0;
+}
+h1,h2{
+    color: olive;
+}
+header nav{
+    background-color: rgba(22, 22, 22, 0.596);
+    width: 100%;
+    position: fixed;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    margin: 7px;
+}
+nav ul li{
+    font-size: large;
+    display: inline-block;
+    margin-right: 2%;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+figure{
+    margin: 0;
+    padding: 0;
+}
+header figure img{
+    margin: 43px 0% 13% 0%;
+    width: 18%;
+}
+section{
+    display: flex;
+    margin-bottom: 2%;
+    flex-wrap: wrap;
+}
+
+.section1 .servicio{
+    text-align: center;
+    width: 50%;
+    flex: 429px;
+}
+.section1 figure img{
+    width: 50%;
+    border-radius: 20px;
+    box-shadow: 10px 10px 15px olive;
+}
+h1 img{
+    width: 20px;
+}
+.div{
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+    width: 95%;
+}
+.div img{
+    width: 2%;
+}
+button{
+    background-color: rgb(2, 150, 2);
+    border: none;
+    border-radius: 19%;
+    width: 20%;
+    height: 40px;
+    color: white;
+}
+.section2 .article2{
+    width: 25%;
+    margin: 15px;
+    flex: 215px;
+}
+.section2 .article2 img{
+    width: 100%;
+    border-style:groove;
+}
+.section3 .figure{
+    width: 25%;
+    margin: 15px;
+    flex: 200px;
+}
+.section3 .figure img{
+    width: 100%;
+    border-style:dashed;
+    border-radius: 3%;
+}
+
+footer{
+    display: flex;
+    border-radius: 3px;
+    box-shadow: 0 0 20px rgba(166, 180, 170, 0.705);
+    width: 98%;
+    margin-left: 1%;
+}
+footer p{
+    text-align: center;
+    flex-basis: 90%;
+}
+footer figure img{
+    width: 160px;
+    margin-top: 18px;
+}

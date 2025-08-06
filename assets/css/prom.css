@@ -1,0 +1,115 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-image: url(../Imagenes/fondoPromociones.jpg);
+    background-size: 75% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 0;
+    margin: 0;
+}
+h1,h2{
+    color: olive;
+    text-align: center;
+}
+.p{
+    padding-left: 12%;
+    padding-right: 12%;
+    font-size: larger;
+    text-align: justify;
+}
+header nav{
+    background-color: rgba(22, 22, 22, 0.63);
+    width: 100%;
+    position: fixed;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    margin: 7px;
+}
+nav ul li{
+    font-size: large;
+    display: inline-block;
+    margin-right: 2%;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+figure{
+    margin: 0;
+    padding: 0;
+}
+header figure img{
+    margin: 43px 0% 13% 0%;
+    width: 18%;
+}
+.seccion1{
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    padding: 1% 7%;
+}
+.articulo2{
+    box-shadow: 10px 3px 5px rgba(106, 142, 35, 0.507);
+    border-radius: 10px;
+    margin: 23px;
+    flex: 20%;
+    text-align: center;
+    padding: 10px;
+}
+.seccion1 .articulo2 .promo{
+    width: 100%;
+}
+.precio{
+    color: rgb(9, 161, 9);
+    font-size:large;
+}
+
+.ver_todo .figure1{
+    margin: 10px;
+}
+.detalle{
+    background-color: olive;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin: 10px;
+    width: 80%;
+    height: 50px;
+    font-size:medium;
+    border-radius: 20px;
+}
+.ver{
+    width: 90%;
+    height: 65px;
+    text-align: right;
+}
+.boton{
+    background-color:rgba(0, 100, 0, 0.733);
+    padding: 10px;
+    color: white;
+    border: none;
+    float: right;
+}
+
+  footer{
+    display: flex;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(166, 180, 170, 0.705);
+    width: 98%;
+    margin-left: 1%;
+}
+footer p{
+    text-align: center;
+    flex-basis: 90%;
+}
+footer figure img{
+    margin-top: 20px;
+    width: 160px;
+}

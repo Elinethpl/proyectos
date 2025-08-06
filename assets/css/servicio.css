@@ -1,0 +1,150 @@
+body{
+    margin: 0;
+}
+.servicios_header{
+    padding: 0;
+    margin: 0;
+    background-image: url(../Imagenes/fondoServicios.jpg);
+    background-size: 100%; /*Eso es para que la imagen ocupe el 100% del header*/
+    background-repeat: no-repeat;
+}
+
+header nav{
+    background-color: rgba(22, 22, 22, 0.582);
+    width: 100%;
+    position: fixed;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    margin: 7px;
+}
+nav ul li{
+    font-size: large;
+    display: inline-block;
+    margin-right: 2%;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    
+}
+figure{
+    margin: 0;
+    padding: 0;
+}
+header figure .a{
+    width: 18%;
+}
+header figure .img{
+    margin: 8% 0% 24% 0%;/*El margen de la imagen ayuda a ser el heigt de la imagen de fondo*/
+}
+header figure .con{
+    margin-top: 5%;
+}
+.usuario{
+    width: 10%;
+    background-color: rgba(128, 128, 0, 0.911);
+    color: rgb(255, 255, 255);
+    margin-left: 3%;
+    padding-bottom: 3%;
+    padding-top: 3%;
+    border-radius: 50%;
+    text-align: center;
+
+}
+
+h2, h1{
+    color: olive;
+    text-align: center;
+    margin: 0;
+}
+section{
+    display: flex;
+    flex-wrap: wrap;
+}
+section article{
+    margin: 15px;
+    padding: 15px;
+    flex: 300px;
+    margin-bottom: 5%;
+}
+section .article1 figure img{
+    float: left;
+    width: 40%;
+}
+section .article1 h2{
+    text-align: center;
+}
+section .article1 figure .peluqueria{
+    border-radius: 19px;
+    box-shadow: 7px 7px 10px olive;
+    margin-right: 3%;
+    margin-bottom: 3%;
+}
+
+.article1 .imagen img{
+    width: 100%;
+}
+section  p span{
+    width: 90%;
+    text-align: justify;
+    display: block;
+    margin: 5px 0 10px 0;
+}
+section .servicio span{
+    font-weight: bold;
+    font-size: large;
+    display: block;
+    margin: 5px 0 10px 0;
+}
+.consulta{
+    background-color: rgb(250, 243, 234);
+}
+.consulta section{
+    justify-content: center;
+    flex-direction: column;
+}
+.consulta section article{
+    text-align: center;
+    margin: 0;
+    padding-bottom: 0;
+}
+.consulta section article form label, select, input, button{
+    margin-top: 10px;
+    padding: 3px;
+}
+.consulta section button{
+    background-color: olive;
+    cursor: pointer;
+    border: none;
+    border-radius: 3px;
+    color: white;
+}
+.consulta table{
+    border-collapse: collapse;
+    margin: 3%;
+}
+.consulta table th,td{
+    padding: 5px;
+
+}
+footer{
+    display: flex;
+    border-radius: 3px;
+    box-shadow: 0px 0px 20px  rgba(166, 180, 170, 0.705);
+    width: 98%;
+    margin-left: 1%;
+    margin-top: 20px;
+}
+footer p{
+    text-align: center;
+    flex-basis: 98%;
+}
+footer figure img{
+    width: 60%;
+    margin-top: 20px;
+}
+
+
